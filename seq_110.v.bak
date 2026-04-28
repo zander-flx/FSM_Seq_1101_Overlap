@@ -1,0 +1,78 @@
+/*====================================
+				SEQUENCE 110
+======================================
+DESCRIPTION:
+	THIS MOORE FSM DETECTS THE
+	SEQUENCE 110, ASSUMING THE 
+	INPUT STREAM ARRIVES
+	LSB-FIRST.
+	
+DESIGN ENGINEER:
+	FELIXANDER B. DOLOSO
+	SETH ANDREI V. GEDALANGA
+
+DATE:
+	APRIL 14, 2026
+
+
+------------------------------------*/
+module seq_110(out, clk, state, rst_n, in);
+	//ports
+	input 				in;
+	input 				rst_n;
+	input					clk;
+	output reg			out;
+	output reg	[1:0]	state;
+	
+	
+	//state
+	localparam [1:0]S0 = 2'b00;
+	localparam [1:0]S1 = 2'b01;
+	localparam [1:0]S2 = 2'b11;
+	localparam [1:0]S3 = 2'b10;
+	reg [1:0]pre; //present state
+	reg [1:0]nxt; //next state
+	wire clk;
+
+	//input block
+	always @(in,pre) begin
+		case(pre)
+			S0:nxt = in? S0:S1;
+			S1:nxt = in? S2:S1;
+			S2:nxt = in? S3:S1;
+			S3:nxt = in? S0:S1;
+			default:nxt = S0;
+		endcase //end of case
+	end //end of always @(in,pre)
+	
+	//sequential block
+	always @(posedge clk, negedge rst_n) begin
+		if(!rst_n) pre = S0;
+		else pre = nxt;
+	end //end of always@(posedge clk, negedge rst_n)
+	//output block
+	always@(pre)begin
+		case (pre)
+			S0:begin	
+					out = 0;
+					state = S0;
+				end //end of S0
+			S1:begin	
+					out = 0;
+					state = S1;
+				end //end of S1
+			S2:begin	
+					out = 0;
+					state = S2;
+				end //end of S2
+			S3:begin	
+					out = 1;
+					state = S3;
+				end //end of S3
+			default:begin	
+					out = 0;
+					state = S0;
+				end //end of default
+		endcase //end of case
+	 end //end of always@(pre)
+endmodule

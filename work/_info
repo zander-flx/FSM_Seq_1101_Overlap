@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vclk_div
+Z0 !s110 1777339257
+!i10b 1
+!s100 HllCeAYb>U1U51P4beL^A2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IKglARU0KIAEbjn@0R[KMm3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap
+w1776137584
+8C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/clk_div.v
+FC:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/clk_div.v
+!i122 11
+L0 17 25
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1777339257.000000
+!s107 C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/clk_div.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vseq_1101_overlap
+R0
+!i10b 1
+!s100 JOV<K?VFE?[ojMFHIF?Bh3
+R1
+IOgH:z<1oL]Vn6gfYQ_]1X0
+R2
+R3
+w1777338653
+8C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/seq_1101_overlap.v
+FC:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/seq_1101_overlap.v
+!i122 12
+L0 19 66
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/seq_1101_overlap.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/seq_1101_overlap.v|
+!i113 1
+R6
+R7
+vtestbench
+R0
+!i10b 1
+!s100 S^ANQz0jPP7gX3XSEj38M0
+R1
+IfoP90od[YV5GVNNb_3=zI2
+R2
+R3
+w1777338902
+8C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/testbench.v
+FC:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/testbench.v
+!i122 14
+L0 2 36
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/testbench.v|
+!i113 1
+R6
+R7
+vtop_seq_1101_overlap
+R0
+!i10b 1
+!s100 ^ALog4dPHVD>l9;6cF4kY3
+R1
+IBocJ6nZ>T<_IA[H][jI=n3
+R2
+R3
+w1777338707
+8C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/top_seq_1101_overlap.v
+FC:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/top_seq_1101_overlap.v
+!i122 13
+L0 2 28
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/top_seq_1101_overlap.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/GitHub/FSM_Seq_1101_Overlap/top_seq_1101_overlap.v|
+!i113 1
+R6
+R7

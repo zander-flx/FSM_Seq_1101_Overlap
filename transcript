@@ -1,0 +1,35 @@
+# Compile of clk_div.v was successful.
+# Compile of seq_1101_overlap.v was successful.
+# Compile of top_seq_1101_overlap.v was successful.
+# 3 compiles, 0 failed with no errors.
+# Compile of clk_div.v was successful.
+# Compile of seq_1101_overlap.v was successful.
+# Compile of top_seq_1101_overlap.v was successful.
+# Compile of testbench.v was successful.
+# 4 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 09:14:08 on Apr 28,2026
+# Loading work.testbench
+# Loading work.seq_1101_overlap
+# Compile of clk_div.v was successful.
+# Compile of seq_1101_overlap.v was successful.
+# Compile of top_seq_1101_overlap.v was successful.
+# Compile of testbench.v was successful.
+# 4 compiles, 0 failed with no errors.
+run
+# Compile of clk_div.v was successful.
+# Compile of seq_1101_overlap.v was successful.
+# Compile of top_seq_1101_overlap.v was successful.
+# Compile of testbench.v was successful.
+# 4 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.seq_1101_overlap
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# End time: 10:59:13 on Apr 28,2026, Elapsed time: 1:45:05
+# Errors: 0, Warnings: 1
